@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qwe72000-lab.github.io/-/sitemap.xml
