@@ -4,7 +4,7 @@
   "baseUrl": "https://qwe72000-lab.github.io/-/",
   "feedUrl": "https://qwe72000-lab.github.io/-/feed.xml",
   "generated": "2026-12-27",
-  "count": 10,
+  "count": 11,
   "categories": [
     {
       "name": "입주·대출 준비",
@@ -20,7 +20,7 @@
     },
     {
       "name": "가전·생활템 비교",
-      "count": 5
+      "count": 6
     }
   ],
   "posts": [
@@ -252,6 +252,29 @@
       "minutes": 3,
       "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/movein-cleaning-essentials/",
+      "affiliate": false
+    },
+    {
+      "order": 11,
+      "slug": "dishwasher-12-vs-14-install-guide",
+      "title": "식기세척기 12인용 vs 14인용 — 설치 공간·급배수·전원 체크리스트",
+      "description": "식기세척기 12인용과 14인용의 차이를 설치 공간, 하부장 치수, 걸레받이, 급수·배수·전원 조건 중심으로 정리했습니다. 주문 전에 재야 할 숫자와 설치가 막히는 자리, 체크리스트를 비교표로 봅니다.",
+      "category": "가전·생활템 비교",
+      "tags": [
+        "식기세척기설치",
+        "식기세척기12인용",
+        "식기세척기14인용",
+        "빌트인식기세척기",
+        "식기세척기설치조건",
+        "하부장치수",
+        "걸레받이",
+        "식기세척기체크리스트",
+        "신혼가전",
+        "주방가전"
+      ],
+      "minutes": 3,
+      "published": "2026-12-27",
+      "url": "https://qwe72000-lab.github.io/-/posts/dishwasher-12-vs-14-install-guide/",
       "affiliate": false
     }
   ]
