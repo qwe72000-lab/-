@@ -3,8 +3,8 @@
   "tagline": "신혼·입주·가전 실전 가이드",
   "baseUrl": "https://qwe72000-lab.github.io/-/",
   "feedUrl": "https://qwe72000-lab.github.io/-/feed.xml",
-  "generated": "2026-12-27",
-  "count": 11,
+  "generated": "2026-12-28",
+  "count": 12,
   "categories": [
     {
       "name": "입주·대출 준비",
@@ -20,7 +20,7 @@
     },
     {
       "name": "가전·생활템 비교",
-      "count": 6
+      "count": 7
     }
   ],
   "posts": [
@@ -275,6 +275,29 @@
       "minutes": 3,
       "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/dishwasher-12-vs-14-install-guide/",
+      "affiliate": false
+    },
+    {
+      "order": 12,
+      "slug": "winter-humidifier-4types-guide",
+      "title": "가습기 4가지 방식 비교 — 가열식·기화식·초음파식·복합식 전기요금·세척·소음 체크리스트",
+      "description": "가습기 가열식·기화식·초음파식·복합식 4가지 방식을 한국소비자원 비교공감 시험 결과로 정리했습니다. 가습량, 월 전기요금, 소음, 증기 온도, 세균 방출 차이와 세척 주기 체크리스트를 비교표로 봅니다.",
+      "category": "가전·생활템 비교",
+      "tags": [
+        "가습기추천",
+        "가습기종류",
+        "가열식가습기",
+        "기화식가습기",
+        "초음파가습기",
+        "복합식가습기",
+        "가습기전기요금",
+        "가습기세척",
+        "가습기소음",
+        "겨울가습기"
+      ],
+      "minutes": 3,
+      "published": "2026-12-28",
+      "url": "https://qwe72000-lab.github.io/-/posts/winter-humidifier-4types-guide/",
       "affiliate": false
     }
   ]

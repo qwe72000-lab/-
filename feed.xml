@@ -6,8 +6,21 @@
     <atom:link href="https://qwe72000-lab.github.io/-/feed.xml" rel="self" type="application/rss+xml"/>
     <description>입주 일정, 대출 서류, 가구·가전 고르는 기준을 표와 체크리스트로 정리한 생활 가이드.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:49:20 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:38:47 +0900</lastBuildDate>
     <generator>집노트 build_site.py</generator>
+    <item>
+      <title>가습기 4가지 방식 비교 — 가열식·기화식·초음파식·복합식 전기요금·세척·소음 체크리스트</title>
+      <link>https://qwe72000-lab.github.io/-/posts/winter-humidifier-4types-guide/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/winter-humidifier-4types-guide/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>가습기추천</category>
+      <category>가습기종류</category>
+      <category>가열식가습기</category>
+      <category>기화식가습기</category>
+      <category>초음파가습기</category>
+      <description>가습기 가열식·기화식·초음파식·복합식 4가지 방식을 한국소비자원 비교공감 시험 결과로 정리했습니다. 가습량, 월 전기요금, 소음, 증기 온도, 세균 방출 차이와 세척 주기 체크리스트를 비교표로 봅니다.</description>
+    </item>
     <item>
       <title>식기세척기 12인용 vs 14인용 — 설치 공간·급배수·전원 체크리스트</title>
       <link>https://qwe72000-lab.github.io/-/posts/dishwasher-12-vs-14-install-guide/</link>
@@ -124,19 +137,6 @@
       <category>매트리스사이즈</category>
       <category>포켓스프링</category>
       <description>신혼집 매트리스를 고를 때 비교할 사이즈, 스프링·라텍스·메모리폼 구조, 쿠션감, 높이, 배송 동선을 표로 정리했습니다. 방수커버·토퍼·베개를 고르는 기준도 함께 봅니다.</description>
-    </item>
-    <item>
-      <title>신혼부부 디딤돌대출 준비서류 체크리스트</title>
-      <link>https://qwe72000-lab.github.io/-/posts/didimdol-loan-documents/</link>
-      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/didimdol-loan-documents/</guid>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-      <category>입주·대출 준비</category>
-      <category>디딤돌대출</category>
-      <category>신혼부부대출</category>
-      <category>디딤돌대출서류</category>
-      <category>기금e든든</category>
-      <category>주택도시기금</category>
-      <description>신혼부부 디딤돌대출 신청 전에 챙기는 서류를 본인·배우자·소득·매매 물건 순서로 정리했습니다. 신청 전 기금e든든 공식 안내 확인이 필요한 이유와 준비 순서를 함께 봅니다.</description>
     </item>
   </channel>
 </rss>
