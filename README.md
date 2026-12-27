@@ -17,11 +17,12 @@
 ├── affiliate_links.json   # 제휴 링크 표 (기본은 {})
 ├── index.html             # 빌드 산출물: 홈
 ├── posts/<slug>/index.html# 빌드 산출물: 글 페이지
-├── assets/                # 빌드 산출물: style.css, app.js, favicon.svg
-├── posts.json             # 빌드 산출물: 글 목록 데이터
+├── assets/                # 빌드 산출물: style.css, app.js, favicon.svg (+ og-image.png, logo-512.png)
+├── posts.json             # 빌드 산출물: 글 목록 데이터(발행일 포함)
 ├── sitemap.xml            # 빌드 산출물
+├── feed.xml               # 빌드 산출물: RSS 2.0 (최신 글 10편)
 ├── robots.txt             # 빌드 산출물
-├── 404.html               # 빌드 산출물
+├── 404.html               # 빌드 산출물(noindex)
 └── .nojekyll              # GitHub Pages Jekyll 비활성화
 ```
 
@@ -32,6 +33,8 @@ python3 build_site.py
 ```
 
 - `content/posts/*.md` 를 번호 순으로 읽어 루트에 정적 HTML을 다시 씁니다.
+- 모든 페이지에 canonical · Open Graph · Twitter Card · JSON-LD(WebSite/Organization/ItemList, 글은 BlogPosting + BreadcrumbList) · RSS `alternate` 링크가 들어갑니다.
+- `feed.xml` 은 최신 글 10편을 담는 RSS 2.0 피드입니다. 발행일은 첫 빌드 때 정해져 `posts.json`에 저장되고, 재빌드해도 그 날짜를 그대로 씁니다(글 원본에 `- **발행일**: YYYY-MM-DD` 를 넣으면 그 날짜를 씁니다).
 - 글 머리 메타(첫 줄 `# 제목`, `- **카테고리**: …`, `- **URL 슬러그**: \`…\``, `- **메타설명**: …`, `- **추천 태그**: …`)와 `<!-- ↓↓↓ 본문 시작 -->` ~ `<!-- ↑↑↑ 본문 끝 -->` 사이 본문을 사용합니다.
 - 빌드 중 자동 정리되는 것
   - `[여기에 직접 찍은 사진 삽입 …]` 줄 제거

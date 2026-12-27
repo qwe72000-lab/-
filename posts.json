@@ -2,6 +2,7 @@
   "site": "집노트",
   "tagline": "신혼·입주·가전 실전 가이드",
   "baseUrl": "https://qwe72000-lab.github.io/-/",
+  "feedUrl": "https://qwe72000-lab.github.io/-/feed.xml",
   "generated": "2026-12-27",
   "count": 10,
   "categories": [
@@ -42,6 +43,7 @@
         "신혼집준비"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/newlywed-movein-timeline/",
       "affiliate": false
     },
@@ -64,6 +66,7 @@
         "대출체크리스트"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/didimdol-loan-documents/",
       "affiliate": false
     },
@@ -86,6 +89,7 @@
         "매트리스체크리스트"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/newlywed-mattress-guide/",
       "affiliate": false
     },
@@ -108,6 +112,7 @@
         "신혼집입주"
       ],
       "minutes": 2,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/movein-preinspection-kit/",
       "affiliate": false
     },
@@ -130,6 +135,7 @@
         "신혼집가구"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/newlywed-sofa-table-layout/",
       "affiliate": false
     },
@@ -152,6 +158,7 @@
         "가전체크리스트"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/newlywed-home-appliances-priority/",
       "affiliate": false
     },
@@ -174,6 +181,7 @@
         "거실인테리어"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/tv-size-viewing-distance/",
       "affiliate": false
     },
@@ -196,6 +204,7 @@
         "신혼가전"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/robot-vacuum-buying-guide/",
       "affiliate": false
     },
@@ -218,6 +227,7 @@
         "가전체크리스트"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/air-purifier-dehumidifier-guide/",
       "affiliate": false
     },
@@ -240,6 +250,7 @@
         "입주장바구니"
       ],
       "minutes": 3,
+      "published": "2026-12-27",
       "url": "https://qwe72000-lab.github.io/-/posts/movein-cleaning-essentials/",
       "affiliate": false
     }

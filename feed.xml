@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>집노트 — 신혼·입주·가전 실전 가이드</title>
+    <link>https://qwe72000-lab.github.io/-/</link>
+    <atom:link href="https://qwe72000-lab.github.io/-/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>입주 일정, 대출 서류, 가구·가전 고르는 기준을 표와 체크리스트로 정리한 생활 가이드.</description>
+    <language>ko</language>
+    <lastBuildDate>Sun, 27 Dec 2026 11:28:15 +0900</lastBuildDate>
+    <generator>집노트 build_site.py</generator>
+    <item>
+      <title>입주 청소·생활 꿀템 — 첫 달 장바구니 정리</title>
+      <link>https://qwe72000-lab.github.io/-/posts/movein-cleaning-essentials/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/movein-cleaning-essentials/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>입주필수템</category>
+      <category>입주청소</category>
+      <category>신혼집살림</category>
+      <category>생활꿀템</category>
+      <category>멀티탭</category>
+      <description>입주 직후와 첫 달에 자주 쓰는 생활템을 비교표로 정리했습니다. 멀티탭, 실리콘 틈새막이, 배수구 트랩, 극세사·스크래퍼, 옷걸이 등 고를 때 확인할 치수와 소재를 함께 봅니다.</description>
+    </item>
+    <item>
+      <title>공기청정기·제습기, 평수별 선택 체크리스트</title>
+      <link>https://qwe72000-lab.github.io/-/posts/air-purifier-dehumidifier-guide/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/air-purifier-dehumidifier-guide/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>공기청정기고르는법</category>
+      <category>공기청정기평수</category>
+      <category>제습기고르는법</category>
+      <category>제습기평수</category>
+      <category>제습기제습량</category>
+      <description>공기청정기와 제습기를 살 때 확인할 면적 표시, CA인증, 필터 교체 비용, 제습량, 소비전력 계산 기준을 표로 정리했습니다. 교체용 필터, 온습도계, 물통 청소용품 기준도 함께 봅니다.</description>
+    </item>
+    <item>
+      <title>로봇청소기 고르는 기준 — 물걸레·직배수 비교표</title>
+      <link>https://qwe72000-lab.github.io/-/posts/robot-vacuum-buying-guide/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/robot-vacuum-buying-guide/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>로봇청소기고르는법</category>
+      <category>로봇청소기비교</category>
+      <category>물걸레로봇청소기</category>
+      <category>직배수로봇청소기</category>
+      <category>로봇청소기도킹스테이션</category>
+      <description>로봇청소기를 고를 때 흡입력, 물걸레 리프팅, 자동 먼지 비움, 직배수 도킹스테이션, 소음, A/S를 비교하는 기준을 표로 정리했습니다. 설치 전 문턱·전원·배수 조건과 세정제·더스트백·경사로 기준도 함께 봅니다.</description>
+    </item>
+    <item>
+      <title>TV 인치별 시청거리와 설치 높이 비교표</title>
+      <link>https://qwe72000-lab.github.io/-/posts/tv-size-viewing-distance/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/tv-size-viewing-distance/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>TV시청거리</category>
+      <category>TV인치</category>
+      <category>TV크기비교</category>
+      <category>거실TV크기</category>
+      <category>TV설치높이</category>
+      <description>TV 55·65·75·83인치를 거실 폭과 시청거리 기준으로 비교한 표입니다. 해상도별 권장 거리, 벽걸이 설치 높이, 브래킷·멀티탭·케이블 정리 기준을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>신혼집 필수가전 우선순위와 예산 배분법</title>
+      <link>https://qwe72000-lab.github.io/-/posts/newlywed-home-appliances-priority/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/newlywed-home-appliances-priority/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>신혼가전</category>
+      <category>필수가전</category>
+      <category>가전우선순위</category>
+      <category>혼수가전</category>
+      <category>신혼집가전</category>
+      <description>신혼집을 꾸릴 때 냉장고, 세탁기·건조기, 에어컨, TV, 로봇청소기를 필수와 선택으로 나누고 예산을 배분하는 순서를 정리했습니다. 품목별로 먼저 정할 사양과 소형가전 체크리스트도 함께 봅니다.</description>
+    </item>
+    <item>
+      <title>신혼집 소파·식탁 배치 — 동선과 치수부터 재는 법</title>
+      <link>https://qwe72000-lab.github.io/-/posts/newlywed-sofa-table-layout/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/newlywed-sofa-table-layout/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가구·공간 배치</category>
+      <category>거실가구배치</category>
+      <category>소파배치</category>
+      <category>식탁배치</category>
+      <category>가구치수</category>
+      <category>동선계획</category>
+      <description>소파와 식탁을 사기 전에 재야 할 벽 길이, 문 열림 반경, 통로 폭, 의자 당기는 공간을 정리했습니다. 마스킹테이프로 바닥에 미리 놓아 보는 방법과 가구 패드·러그·테이블매트 기준도 함께 봅니다.</description>
+    </item>
+    <item>
+      <title>입주 사전점검 준비물 체크리스트 — 구역별 점검표</title>
+      <link>https://qwe72000-lab.github.io/-/posts/movein-preinspection-kit/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/movein-preinspection-kit/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>입주 필수템·꿀팁</category>
+      <category>사전점검준비물</category>
+      <category>입주사전점검</category>
+      <category>아파트사전점검</category>
+      <category>사전점검체크리스트</category>
+      <category>레이저줄자</category>
+      <description>아파트 입주 사전점검에 가져갈 준비물과 현관·거실·주방·욕실·베란다 구역별 점검 항목을 정리했습니다. 사진 찍는 요령과 점검 뒤 하자 보수 등록 순서도 함께 봅니다.</description>
+    </item>
+    <item>
+      <title>신혼 매트리스 고르는 기준 — 사이즈·구조·쿠션감 비교표</title>
+      <link>https://qwe72000-lab.github.io/-/posts/newlywed-mattress-guide/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/newlywed-mattress-guide/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가구·공간 배치</category>
+      <category>매트리스고르는법</category>
+      <category>신혼매트리스</category>
+      <category>매트리스비교</category>
+      <category>매트리스사이즈</category>
+      <category>포켓스프링</category>
+      <description>신혼집 매트리스를 고를 때 비교할 사이즈, 스프링·라텍스·메모리폼 구조, 쿠션감, 높이, 배송 동선을 표로 정리했습니다. 방수커버·토퍼·베개를 고르는 기준도 함께 봅니다.</description>
+    </item>
+    <item>
+      <title>신혼부부 디딤돌대출 준비서류 체크리스트</title>
+      <link>https://qwe72000-lab.github.io/-/posts/didimdol-loan-documents/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/didimdol-loan-documents/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>입주·대출 준비</category>
+      <category>디딤돌대출</category>
+      <category>신혼부부대출</category>
+      <category>디딤돌대출서류</category>
+      <category>기금e든든</category>
+      <category>주택도시기금</category>
+      <description>신혼부부 디딤돌대출 신청 전에 챙기는 서류를 본인·배우자·소득·매매 물건 순서로 정리했습니다. 신청 전 기금e든든 공식 안내 확인이 필요한 이유와 준비 순서를 함께 봅니다.</description>
+    </item>
+    <item>
+      <title>신혼부부 입주 타임라인 — 입주 90일 전부터 입주일까지</title>
+      <link>https://qwe72000-lab.github.io/-/posts/newlywed-movein-timeline/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/newlywed-movein-timeline/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>입주·대출 준비</category>
+      <category>신혼부부입주준비</category>
+      <category>입주타임라인</category>
+      <category>아파트입주준비물</category>
+      <category>입주지정일</category>
+      <category>사전점검</category>
+      <description>신혼부부가 새 아파트에 들어가기 전에 확인할 일을 D-90부터 입주일까지 순서대로 정리했습니다. 대출 실행일, 사전점검, 전입신고, 관리비 예납까지 표와 체크리스트로 봅니다.</description>
+    </item>
+  </channel>
+</rss>

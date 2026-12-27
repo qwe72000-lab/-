@@ -4,7 +4,8 @@
 
 content/posts/*.md 를 읽어 저장소 루트에 정적 사이트를 만든다.
   index.html, posts/<slug>/index.html, posts.json, sitemap.xml,
-  robots.txt, 404.html, assets/style.css, assets/app.js, assets/favicon.svg
+  feed.xml, robots.txt, 404.html, assets/style.css, assets/app.js,
+  assets/favicon.svg
 
 실행:
     python3 build_site.py
@@ -16,7 +17,8 @@ import json
 import re
 import shutil
 import sys
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
+from email.utils import format_datetime
 from pathlib import Path
 from urllib.parse import quote
 
@@ -25,11 +27,17 @@ CONTENT_DIR = ROOT / "content" / "posts"
 TEMPLATE_DIR = ROOT / "templates"
 ASSETS_DIR = ROOT / "assets"
 AFFILIATE_FILE = ROOT / "affiliate_links.json"
+OG_IMAGE_PATH = ASSETS_DIR / "og-image.png"
+OG_IMAGE_ALT = "집노트 — 신혼·입주·가전 실전 가이드"
 
 SITE_NAME = "집노트"
 SITE_TAGLINE = "신혼·입주·가전 실전 가이드"
 SITE_DESC = "입주 일정, 대출 서류, 가구·가전 고르는 기준을 표와 체크리스트로 정리한 생활 가이드."
 BASE_URL = "https://qwe72000-lab.github.io/-/"
+OG_IMAGE_URL = BASE_URL + "assets/og-image.png"
+FEED_URL = BASE_URL + "feed.xml"
+FEED_LIMIT = 10
+KST = timezone(timedelta(hours=9))
 DISCLOSURE = (
     "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 )
@@ -437,7 +445,9 @@ def parse_post(path: Path, affiliate: dict) -> dict:
         "stats": stats,
         "used_links": used_links,
         "minutes": minutes,
+        "char_count": char_count,
         "source": path.name,
+        "published_meta": meta.get("발행일") or meta.get("작성일") or "",
     }
 
 
@@ -481,10 +491,46 @@ THEME_BOOT_JS = (
 
 def head_html(*, title: str, description: str, canonical: str, root: str,
               og_type: str = "website", keywords: list[str] | None = None,
-              jsonld: dict | None = None) -> str:
+              jsonld: dict | None = None, noindex: bool = False,
+              article: dict | None = None) -> str:
     kw = ""
     if keywords:
         kw = f'\n<meta name="keywords" content="{esc(", ".join(keywords))}">'
+    robots = (
+        '<meta name="robots" content="noindex, follow">'
+        if noindex
+        else '<meta name="robots" content="index, follow, max-image-preview:large">'
+    )
+    has_og_image = OG_IMAGE_PATH.exists()
+    og_image = ""
+    if has_og_image:
+        og_image = (
+            f'\n<meta property="og:image" content="{esc(OG_IMAGE_URL)}">'
+            '\n<meta property="og:image:width" content="1200">'
+            '\n<meta property="og:image:height" content="630">'
+            f'\n<meta property="og:image:alt" content="{esc(OG_IMAGE_ALT)}">'
+            f'\n<meta name="twitter:image" content="{esc(OG_IMAGE_URL)}">'
+            f'\n<meta name="twitter:image:alt" content="{esc(OG_IMAGE_ALT)}">'
+        )
+    twitter_card = "summary_large_image" if has_og_image else "summary"
+    article_meta = ""
+    if article:
+        bits: list[str] = []
+        if article.get("published"):
+            bits.append(
+                f'\n<meta property="article:published_time" content="{esc(article["published"])}">'
+            )
+        if article.get("modified"):
+            bits.append(
+                f'\n<meta property="article:modified_time" content="{esc(article["modified"])}">'
+            )
+        if article.get("section"):
+            bits.append(
+                f'\n<meta property="article:section" content="{esc(article["section"])}">'
+            )
+        for tag in article.get("tags") or []:
+            bits.append(f'\n<meta property="article:tag" content="{esc(tag)}">')
+        article_meta = "".join(bits)
     ld = ""
     if jsonld:
         ld_text = json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/")
@@ -493,8 +539,10 @@ def head_html(*, title: str, description: str, canonical: str, root: str,
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
-<meta name="description" content="{esc(description)}">{kw}
+<meta name="description" content="{esc(description)}">
+{robots}{kw}
 <link rel="canonical" href="{esc(canonical)}">
+<link rel="alternate" type="application/rss+xml" title="{esc(SITE_NAME)} RSS" href="{esc(root)}feed.xml">
 <meta name="theme-color" content="#1f6f5c" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1311" media="(prefers-color-scheme: dark)">
 <meta property="og:site_name" content="{SITE_NAME}">
@@ -502,8 +550,10 @@ def head_html(*, title: str, description: str, canonical: str, root: str,
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
-<meta property="og:url" content="{esc(canonical)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="{esc(canonical)}">{og_image}{article_meta}
+<meta name="twitter:card" content="{twitter_card}">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(description)}">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/style.css">
 {THEME_BOOT_JS}{ld}
@@ -533,6 +583,7 @@ def footer_html(root: str) -> str:
     <nav class="footer-nav" aria-label="바닥글 메뉴">
       <a href="{root}index.html">홈</a>
       <a href="{root}index.html#posts">글 목록</a>
+      <a href="{root}feed.xml">RSS</a>
       <a href="#top">맨 위로</a>
     </nav>
     <p class="footer-copy">© {SITE_NAME}</p>
@@ -543,6 +594,46 @@ def footer_html(root: str) -> str:
 # ---------------------------------------------------------------------------
 # 페이지 생성
 # ---------------------------------------------------------------------------
+
+
+def iso_dt(day: str, time: str = "09:00:00") -> str:
+    """YYYY-MM-DD → ISO 8601(+09:00)."""
+    return f"{day}T{time}+09:00"
+
+
+def rfc822(day: str, time: str = "09:00:00") -> str:
+    """YYYY-MM-DD → RFC 822(RSS pubDate) 문자열."""
+    return format_datetime(datetime.fromisoformat(f"{day}T{time}+09:00"))
+
+
+def organization_ld() -> dict:
+    org: dict = {
+        "@type": "Organization",
+        "@id": BASE_URL + "#organization",
+        "name": SITE_NAME,
+        "url": BASE_URL,
+    }
+    logo_path = ASSETS_DIR / "logo-512.png"
+    if logo_path.exists():
+        org["logo"] = {
+            "@type": "ImageObject",
+            "url": BASE_URL + "assets/logo-512.png",
+            "width": 512,
+            "height": 512,
+        }
+    return org
+
+
+def website_ld() -> dict:
+    return {
+        "@type": "WebSite",
+        "@id": BASE_URL + "#website",
+        "name": SITE_NAME,
+        "description": SITE_DESC,
+        "url": BASE_URL,
+        "inLanguage": "ko",
+        "publisher": {"@id": BASE_URL + "#organization"},
+    }
 
 
 def build_index(posts: list[dict], categories: list[str]) -> str:
@@ -576,11 +667,35 @@ def build_index(posts: list[dict], categories: list[str]) -> str:
 
     jsonld = {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": SITE_NAME,
-        "description": SITE_DESC,
-        "url": BASE_URL,
-        "inLanguage": "ko",
+        "@graph": [
+            {
+                **website_ld(),
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": BASE_URL + "?q={search_term_string}",
+                    },
+                    "query-input": "required name=search_term_string",
+                },
+            },
+            organization_ld(),
+            {
+                "@type": "ItemList",
+                "@id": BASE_URL + "#postlist",
+                "name": f"{SITE_NAME} 글 목록",
+                "numberOfItems": len(posts),
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": idx,
+                        "url": f"{BASE_URL}posts/{p['slug']}/",
+                        "name": p["title"],
+                    }
+                    for idx, p in enumerate(posts, 1)
+                ],
+            },
+        ],
     }
 
     head = head_html(
@@ -588,6 +703,10 @@ def build_index(posts: list[dict], categories: list[str]) -> str:
         description=SITE_DESC,
         canonical=BASE_URL,
         root="",
+        keywords=[
+            "신혼집", "입주준비", "입주체크리스트", "신혼부부대출", "디딤돌대출",
+            "가구배치", "가전비교", "생활가이드",
+        ],
         jsonld=jsonld,
     )
 
@@ -699,17 +818,49 @@ def build_post(
         stat_bits.append(f'체크 항목 {post["stats"]["tasks"]}개')
     stat_text = " · ".join(stat_bits)
 
-    jsonld = {
-        "@context": "https://schema.org",
+    published = post.get("published") or date.today().isoformat()
+    category_url = f"{BASE_URL}index.html?cat={quote(post['category'])}"
+    article_node: dict = {
         "@type": "BlogPosting",
+        "@id": canonical + "#article",
         "headline": post["title"],
         "description": post["description"],
         "inLanguage": "ko",
         "url": canonical,
-        "mainEntityOfPage": canonical,
+        "mainEntityOfPage": {"@id": canonical},
         "keywords": ", ".join(post["tags"]),
         "articleSection": post["category"],
-        "publisher": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
+        "wordCount": post.get("char_count", 0),
+        "timeRequired": f"PT{post['minutes']}M",
+        "datePublished": iso_dt(published),
+        "dateModified": iso_dt(published),
+        "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
+        "publisher": {"@id": BASE_URL + "#organization"},
+        "isPartOf": {"@id": BASE_URL + "#website"},
+    }
+    if OG_IMAGE_PATH.exists():
+        article_node["image"] = {
+            "@type": "ImageObject",
+            "url": OG_IMAGE_URL,
+            "width": 1200,
+            "height": 630,
+        }
+    jsonld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            article_node,
+            {
+                "@type": "BreadcrumbList",
+                "@id": canonical + "#breadcrumb",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": SITE_NAME, "item": BASE_URL},
+                    {"@type": "ListItem", "position": 2, "name": post["category"], "item": category_url},
+                    {"@type": "ListItem", "position": 3, "name": post["title"], "item": canonical},
+                ],
+            },
+            website_ld(),
+            organization_ld(),
+        ],
     }
 
     head = head_html(
@@ -720,6 +871,12 @@ def build_post(
         og_type="article",
         keywords=post["tags"],
         jsonld=jsonld,
+        article={
+            "published": iso_dt(published),
+            "modified": iso_dt(published),
+            "section": post["category"],
+            "tags": post["tags"],
+        },
     )
 
     return f"""<!doctype html>
@@ -763,6 +920,7 @@ def build_404(posts: list[dict]) -> str:
         description="요청한 페이지를 찾을 수 없습니다.",
         canonical=BASE_URL,
         root=root,
+        noindex=True,
     )
     return f"""<!doctype html>
 <html lang="ko">
@@ -787,8 +945,9 @@ def build_404(posts: list[dict]) -> str:
 def build_sitemap(posts: list[dict], lastmod: str) -> str:
     urls = [f"  <url>\n    <loc>{BASE_URL}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>"]
     for p in posts:
+        post_mod = p.get("published") or lastmod
         urls.append(
-            f"  <url>\n    <loc>{BASE_URL}posts/{p['slug']}/</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>"
+            f"  <url>\n    <loc>{BASE_URL}posts/{p['slug']}/</loc>\n    <lastmod>{post_mod}</lastmod>\n  </url>"
         )
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -796,6 +955,57 @@ def build_sitemap(posts: list[dict], lastmod: str) -> str:
         + "\n".join(urls)
         + "\n</urlset>\n"
     )
+
+
+def build_feed(posts: list[dict], built_at: datetime) -> str:
+    """RSS 2.0 피드. 최신 글 FEED_LIMIT(10)편을 최신순으로 담는다."""
+    latest = sorted(
+        posts, key=lambda p: (p.get("published") or "", p.get("order") or 0), reverse=True
+    )[:FEED_LIMIT]
+    items: list[str] = []
+    for p in latest:
+        link = f"{BASE_URL}posts/{p['slug']}/"
+        cats = [p["category"]] + [t for t in p["tags"][:5]]
+        cat_xml = "".join(f"\n      <category>{esc(c)}</category>" for c in cats)
+        items.append(
+            "    <item>\n"
+            f"      <title>{esc(p['title'])}</title>\n"
+            f"      <link>{esc(link)}</link>\n"
+            f'      <guid isPermaLink="true">{esc(link)}</guid>\n'
+            f"      <pubDate>{esc(rfc822(p.get('published') or built_at.date().isoformat()))}</pubDate>"
+            f"{cat_xml}\n"
+            f"      <description>{esc(p['description'])}</description>\n"
+            "    </item>"
+        )
+    last_build = format_datetime(built_at.astimezone(KST))
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        f"    <title>{esc(SITE_NAME)} — {esc(SITE_TAGLINE)}</title>\n"
+        f"    <link>{esc(BASE_URL)}</link>\n"
+        f'    <atom:link href="{esc(FEED_URL)}" rel="self" type="application/rss+xml"/>\n'
+        f"    <description>{esc(SITE_DESC)}</description>\n"
+        "    <language>ko</language>\n"
+        f"    <lastBuildDate>{esc(last_build)}</lastBuildDate>\n"
+        "    <generator>집노트 build_site.py</generator>\n"
+        + "\n".join(items)
+        + "\n  </channel>\n</rss>\n"
+    )
+
+
+def load_published_dates() -> dict[str, str]:
+    """기존 posts.json에 저장된 발행일을 재사용해 재빌드 시 날짜가 바뀌지 않게 한다."""
+    path = ROOT / "posts.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    out: dict[str, str] = {}
+    for p in data.get("posts", []):
+        if isinstance(p, dict) and p.get("slug") and p.get("published"):
+            out[str(p["slug"])] = str(p["published"])[:10]
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -829,6 +1039,15 @@ def main() -> int:
         if not p["order"]:
             p["order"] = i
     posts.sort(key=lambda p: (p["order"], p["source"]))
+
+    today = date.today().isoformat()
+    prev_dates = load_published_dates()
+    for p in posts:
+        meta_day = p.pop("published_meta", "") or ""
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", meta_day):
+            p["published"] = meta_day
+        else:
+            p["published"] = prev_dates.get(p["slug"], today)
 
     slugs = [p["slug"] for p in posts]
     if len(set(slugs)) != len(slugs):
@@ -872,6 +1091,8 @@ def main() -> int:
     today = date.today().isoformat()
     (ROOT / "404.html").write_text(build_404(posts), encoding="utf-8")
     (ROOT / "sitemap.xml").write_text(build_sitemap(posts, today), encoding="utf-8")
+    built_at = datetime.now(KST)
+    (ROOT / "feed.xml").write_text(build_feed(posts, built_at), encoding="utf-8")
     (ROOT / "robots.txt").write_text(
         "User-agent: *\nAllow: /\n\nSitemap: " + BASE_URL + "sitemap.xml\n", encoding="utf-8"
     )
@@ -881,6 +1102,7 @@ def main() -> int:
         "site": SITE_NAME,
         "tagline": SITE_TAGLINE,
         "baseUrl": BASE_URL,
+        "feedUrl": FEED_URL,
         "generated": today,
         "count": len(posts),
         "categories": [{"name": c, "count": sum(1 for p in posts if p["category"] == c)} for c in categories],
@@ -893,6 +1115,7 @@ def main() -> int:
                 "category": p["category"],
                 "tags": p["tags"],
                 "minutes": p["minutes"],
+                "published": p["published"],
                 "url": f"{BASE_URL}posts/{p['slug']}/",
                 "affiliate": bool(p["used_links"]),
             }
@@ -904,7 +1127,7 @@ def main() -> int:
     )
 
     # 요약
-    print(f"[집노트] 글 {len(posts)}편 빌드 완료 → {ROOT}")
+    print(f"[집노트] 글 {len(posts)}편 빌드 완료 → {ROOT} (feed.xml {min(len(posts), FEED_LIMIT)}편 포함)")
     for p in posts:
         flags = []
         if p["used_links"]:
