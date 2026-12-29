@@ -6,8 +6,21 @@
     <atom:link href="https://qwe72000-lab.github.io/-/feed.xml" rel="self" type="application/rss+xml"/>
     <description>입주 일정, 대출 서류, 가구·가전 고르는 기준을 표와 체크리스트로 정리한 생활 가이드.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:36:33 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:13:27 +0900</lastBuildDate>
     <generator>집노트 build_site.py</generator>
+    <item>
+      <title>음식물처리기 방식 비교 — 건조·분쇄형 vs 미생물형 vs 습식분쇄형(합법 기준·유지비 체크리스트)</title>
+      <link>https://qwe72000-lab.github.io/-/posts/food-waste-disposer-guide/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/food-waste-disposer-guide/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>음식물처리기</category>
+      <category>음식물처리기비교</category>
+      <category>건조분쇄형</category>
+      <category>미생물음식물처리기</category>
+      <category>음식물분쇄기합법</category>
+      <description>가정용 음식물처리기를 고를 때 건조·분쇄형, 미생물형, 싱크대 부착형(습식분쇄형)의 차이와 한국소비자원 비교공감 제2025-2호(9종 시험) 기준 감량률·처리시간·연간 유지비, 하수도법 합법 인증 확인법을 표로 정리했습니다.</description>
+    </item>
     <item>
       <title>호텔 수건 고르는 기준 — 30수 vs 40수·170g vs 200g·평량·첫 세탁 체크리스트</title>
       <link>https://qwe72000-lab.github.io/-/posts/hotel-towel-buying-washing-guide/</link>
@@ -124,19 +137,6 @@
       <category>가구치수</category>
       <category>동선계획</category>
       <description>소파와 식탁을 사기 전에 재야 할 벽 길이, 문 열림 반경, 통로 폭, 의자 당기는 공간을 정리했습니다. 마스킹테이프로 바닥에 미리 놓아 보는 방법과 가구 패드·러그·테이블매트 기준도 함께 봅니다.</description>
-    </item>
-    <item>
-      <title>입주 사전점검 준비물 체크리스트 — 구역별 점검표</title>
-      <link>https://qwe72000-lab.github.io/-/posts/movein-preinspection-kit/</link>
-      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/movein-preinspection-kit/</guid>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-      <category>입주 필수템·꿀팁</category>
-      <category>사전점검준비물</category>
-      <category>입주사전점검</category>
-      <category>아파트사전점검</category>
-      <category>사전점검체크리스트</category>
-      <category>레이저줄자</category>
-      <description>아파트 입주 사전점검에 가져갈 준비물과 현관·거실·주방·욕실·베란다 구역별 점검 항목을 정리했습니다. 사진 찍는 요령과 점검 뒤 하자 보수 등록 순서도 함께 봅니다.</description>
     </item>
   </channel>
 </rss>

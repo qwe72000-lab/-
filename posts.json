@@ -3,8 +3,8 @@
   "tagline": "신혼·입주·가전 실전 가이드",
   "baseUrl": "https://qwe72000-lab.github.io/-/",
   "feedUrl": "https://qwe72000-lab.github.io/-/feed.xml",
-  "generated": "2026-12-29",
-  "count": 13,
+  "generated": "2026-12-30",
+  "count": 14,
   "categories": [
     {
       "name": "입주·대출 준비",
@@ -20,7 +20,7 @@
     },
     {
       "name": "가전·생활템 비교",
-      "count": 7
+      "count": 8
     }
   ],
   "posts": [
@@ -321,6 +321,29 @@
       "minutes": 3,
       "published": "2026-12-29",
       "url": "https://qwe72000-lab.github.io/-/posts/hotel-towel-buying-washing-guide/",
+      "affiliate": false
+    },
+    {
+      "order": 14,
+      "slug": "food-waste-disposer-guide",
+      "title": "음식물처리기 방식 비교 — 건조·분쇄형 vs 미생물형 vs 습식분쇄형(합법 기준·유지비 체크리스트)",
+      "description": "가정용 음식물처리기를 고를 때 건조·분쇄형, 미생물형, 싱크대 부착형(습식분쇄형)의 차이와 한국소비자원 비교공감 제2025-2호(9종 시험) 기준 감량률·처리시간·연간 유지비, 하수도법 합법 인증 확인법을 표로 정리했습니다.",
+      "category": "가전·생활템 비교",
+      "tags": [
+        "음식물처리기",
+        "음식물처리기비교",
+        "건조분쇄형",
+        "미생물음식물처리기",
+        "음식물분쇄기합법",
+        "주방용오물분쇄기인증",
+        "신혼가전",
+        "입주가전",
+        "한국소비자원음식물처리기",
+        "음식물처리기유지비"
+      ],
+      "minutes": 4,
+      "published": "2026-12-30",
+      "url": "https://qwe72000-lab.github.io/-/posts/food-waste-disposer-guide/",
       "affiliate": false
     }
   ]
