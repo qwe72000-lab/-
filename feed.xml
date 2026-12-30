@@ -6,8 +6,21 @@
     <atom:link href="https://qwe72000-lab.github.io/-/feed.xml" rel="self" type="application/rss+xml"/>
     <description>입주 일정, 대출 서류, 가구·가전 고르는 기준을 표와 체크리스트로 정리한 생활 가이드.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:13:27 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:13:18 +0900</lastBuildDate>
     <generator>집노트 build_site.py</generator>
+    <item>
+      <title>전기매트 vs 카본매트 vs 온수매트 — 전기요금·전자파·세탁·저온화상 안전 체크리스트</title>
+      <link>https://qwe72000-lab.github.io/-/posts/electric-mat-vs-carbon-vs-water-mat/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/electric-mat-vs-carbon-vs-water-mat/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>전기매트</category>
+      <category>카본매트</category>
+      <category>온수매트</category>
+      <category>카본매트온수매트차이</category>
+      <category>전기매트전기요금</category>
+      <description>전기매트·카본(탄소)매트·온수매트의 구조 차이를 한국소비자원 「비교공감 제2025-22호」 탄소매트 10종 시험(최대 표면온도·온도편차·발열속도·월 에너지비용)과 온수매트 13종 시험, 한전 주택용 누진 요금, 행정안전부 화재 통계 기준으로 표로 정리했습니다.</description>
+    </item>
     <item>
       <title>음식물처리기 방식 비교 — 건조·분쇄형 vs 미생물형 vs 습식분쇄형(합법 기준·유지비 체크리스트)</title>
       <link>https://qwe72000-lab.github.io/-/posts/food-waste-disposer-guide/</link>
@@ -124,19 +137,6 @@
       <category>혼수가전</category>
       <category>신혼집가전</category>
       <description>신혼집을 꾸릴 때 냉장고, 세탁기·건조기, 에어컨, TV, 로봇청소기를 필수와 선택으로 나누고 예산을 배분하는 순서를 정리했습니다. 품목별로 먼저 정할 사양과 소형가전 체크리스트도 함께 봅니다.</description>
-    </item>
-    <item>
-      <title>신혼집 소파·식탁 배치 — 동선과 치수부터 재는 법</title>
-      <link>https://qwe72000-lab.github.io/-/posts/newlywed-sofa-table-layout/</link>
-      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/newlywed-sofa-table-layout/</guid>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-      <category>가구·공간 배치</category>
-      <category>거실가구배치</category>
-      <category>소파배치</category>
-      <category>식탁배치</category>
-      <category>가구치수</category>
-      <category>동선계획</category>
-      <description>소파와 식탁을 사기 전에 재야 할 벽 길이, 문 열림 반경, 통로 폭, 의자 당기는 공간을 정리했습니다. 마스킹테이프로 바닥에 미리 놓아 보는 방법과 가구 패드·러그·테이블매트 기준도 함께 봅니다.</description>
     </item>
   </channel>
 </rss>

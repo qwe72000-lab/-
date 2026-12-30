@@ -3,8 +3,8 @@
   "tagline": "신혼·입주·가전 실전 가이드",
   "baseUrl": "https://qwe72000-lab.github.io/-/",
   "feedUrl": "https://qwe72000-lab.github.io/-/feed.xml",
-  "generated": "2026-12-30",
-  "count": 14,
+  "generated": "2026-12-31",
+  "count": 15,
   "categories": [
     {
       "name": "입주·대출 준비",
@@ -20,7 +20,7 @@
     },
     {
       "name": "가전·생활템 비교",
-      "count": 8
+      "count": 9
     }
   ],
   "posts": [
@@ -344,6 +344,29 @@
       "minutes": 4,
       "published": "2026-12-30",
       "url": "https://qwe72000-lab.github.io/-/posts/food-waste-disposer-guide/",
+      "affiliate": false
+    },
+    {
+      "order": 15,
+      "slug": "electric-mat-vs-carbon-vs-water-mat",
+      "title": "전기매트 vs 카본매트 vs 온수매트 — 전기요금·전자파·세탁·저온화상 안전 체크리스트",
+      "description": "전기매트·카본(탄소)매트·온수매트의 구조 차이를 한국소비자원 「비교공감 제2025-22호」 탄소매트 10종 시험(최대 표면온도·온도편차·발열속도·월 에너지비용)과 온수매트 13종 시험, 한전 주택용 누진 요금, 행정안전부 화재 통계 기준으로 표로 정리했습니다.",
+      "category": "가전·생활템 비교",
+      "tags": [
+        "전기매트",
+        "카본매트",
+        "온수매트",
+        "카본매트온수매트차이",
+        "전기매트전기요금",
+        "전기요금누진제",
+        "저온화상",
+        "전기장판세탁",
+        "한국소비자원탄소매트",
+        "겨울난방가전"
+      ],
+      "minutes": 3,
+      "published": "2026-12-31",
+      "url": "https://qwe72000-lab.github.io/-/posts/electric-mat-vs-carbon-vs-water-mat/",
       "affiliate": false
     }
   ]
