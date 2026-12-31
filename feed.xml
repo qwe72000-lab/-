@@ -6,8 +6,21 @@
     <atom:link href="https://qwe72000-lab.github.io/-/feed.xml" rel="self" type="application/rss+xml"/>
     <description>입주 일정, 대출 서류, 가구·가전 고르는 기준을 표와 체크리스트로 정리한 생활 가이드.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:13:18 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:18:14 +0900</lastBuildDate>
     <generator>집노트 build_site.py</generator>
+    <item>
+      <title>밀폐용기 유리 vs PP 플라스틱 vs 스테인리스 — 전자레인지·냉동·세척 조건과 표시 확인 체크리스트</title>
+      <link>https://qwe72000-lab.github.io/-/posts/airtight-container-glass-vs-pp-guide/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/airtight-container-glass-vs-pp-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>입주 필수템·꿀팁</category>
+      <category>밀폐용기</category>
+      <category>반찬통</category>
+      <category>유리밀폐용기</category>
+      <category>밀폐용기추천</category>
+      <category>전자레인지용기</category>
+      <description>밀폐용기를 유리·PP 플라스틱·스테인리스로 나눠 전자레인지·냉동·세척 조건, &#x27;전자레인지용&#x27; 표시 확인법, 배달 용기 재사용 주의까지 식약처와 서울시보건환경연구원 자료 기준으로 정리했습니다.</description>
+    </item>
     <item>
       <title>전기매트 vs 카본매트 vs 온수매트 — 전기요금·전자파·세탁·저온화상 안전 체크리스트</title>
       <link>https://qwe72000-lab.github.io/-/posts/electric-mat-vs-carbon-vs-water-mat/</link>
@@ -124,19 +137,6 @@
       <category>거실TV크기</category>
       <category>TV설치높이</category>
       <description>TV 55·65·75·83인치를 거실 폭과 시청거리 기준으로 비교한 표입니다. 해상도별 권장 거리, 벽걸이 설치 높이, 브래킷·멀티탭·케이블 정리 기준을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>신혼집 필수가전 우선순위와 예산 배분법</title>
-      <link>https://qwe72000-lab.github.io/-/posts/newlywed-home-appliances-priority/</link>
-      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/newlywed-home-appliances-priority/</guid>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-      <category>가전·생활템 비교</category>
-      <category>신혼가전</category>
-      <category>필수가전</category>
-      <category>가전우선순위</category>
-      <category>혼수가전</category>
-      <category>신혼집가전</category>
-      <description>신혼집을 꾸릴 때 냉장고, 세탁기·건조기, 에어컨, TV, 로봇청소기를 필수와 선택으로 나누고 예산을 배분하는 순서를 정리했습니다. 품목별로 먼저 정할 사양과 소형가전 체크리스트도 함께 봅니다.</description>
     </item>
   </channel>
 </rss>
