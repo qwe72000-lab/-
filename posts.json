@@ -344,7 +344,7 @@
       "minutes": 4,
       "published": "2026-12-30",
       "url": "https://qwe72000-lab.github.io/-/posts/food-waste-disposer-guide/",
-      "affiliate": false
+      "affiliate": true
     },
     {
       "order": 15,
@@ -367,7 +367,7 @@
       "minutes": 3,
       "published": "2026-12-31",
       "url": "https://qwe72000-lab.github.io/-/posts/electric-mat-vs-carbon-vs-water-mat/",
-      "affiliate": false
+      "affiliate": true
     },
     {
       "order": 16,
