@@ -789,7 +789,7 @@ def build_post(
     notice_html = ""
     if post["used_links"]:
         notice_html = (
-            f'      <p class="notice"><span aria-hidden="true">ⓘ</span><span>{esc(DISCLOSURE)}</span></p>\n'
+            f'<p class="notice notice-top"><span aria-hidden="true">ⓘ</span><span>{esc(DISCLOSURE)}</span></p>\n'
         )
 
     def pager_cell(target: dict | None, label: str, cls: str) -> str:
@@ -898,10 +898,10 @@ def build_post(
         <div class="post-meta"><span>약 {post['minutes']}분 분량</span>{f'<span aria-hidden="true">·</span><span>{esc(stat_text)}</span>' if stat_text else ''}</div>
       </header>
 {toc_html}      <div class="prose">
-{post['body_html']}
+{notice_html}{post['body_html']}
       </div>
       <footer class="post-foot">
-{notice_html}{tags_html}{pager_html}        <a class="back-link" href="{root}index.html">← 글 목록으로</a>
+{tags_html}{pager_html}        <a class="back-link" href="{root}index.html">← 글 목록으로</a>
       </footer>
     </div>
   </article>

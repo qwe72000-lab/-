@@ -855,6 +855,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--muted);
 }
 
+/* 제휴 고지: 본문 시작 전 맨 위에 표시 */
+.prose > .notice-top {
+  margin: 0 0 1.5em;
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+  background: var(--accent-soft);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
