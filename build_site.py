@@ -34,6 +34,8 @@ SITE_NAME = "집노트"
 SITE_TAGLINE = "신혼·입주·가전 실전 가이드"
 SITE_DESC = "입주 일정, 대출 서류, 가구·가전 고르는 기준을 표와 체크리스트로 정리한 생활 가이드."
 BASE_URL = "https://qwe72000-lab.github.io/-/"
+# 검색엔진 소유확인 — Google Search Console (URL 접두어 속성 https://qwe72000-lab.github.io/-/)
+GOOGLE_SITE_VERIFICATION = "1IZKGOozIWoPmcQS_u8IdM1cu14_w-_1nN963-88KKk"
 OG_IMAGE_URL = BASE_URL + "assets/og-image.png"
 FEED_URL = BASE_URL + "feed.xml"
 FEED_LIMIT = 10
@@ -501,6 +503,12 @@ def head_html(*, title: str, description: str, canonical: str, root: str,
         if noindex
         else '<meta name="robots" content="index, follow, max-image-preview:large">'
     )
+    verify_meta = ""
+    if GOOGLE_SITE_VERIFICATION:
+        verify_meta = (
+            '\n<meta name="google-site-verification" '
+            f'content="{esc(GOOGLE_SITE_VERIFICATION)}" />'
+        )
     has_og_image = OG_IMAGE_PATH.exists()
     og_image = ""
     if has_og_image:
@@ -540,7 +548,7 @@ def head_html(*, title: str, description: str, canonical: str, root: str,
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-{robots}{kw}
+{robots}{kw}{verify_meta}
 <link rel="canonical" href="{esc(canonical)}">
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE_NAME)} RSS" href="{esc(root)}feed.xml">
 <meta name="theme-color" content="#1f6f5c" media="(prefers-color-scheme: light)">
