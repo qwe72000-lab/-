@@ -4,7 +4,7 @@
   "baseUrl": "https://qwe72000-lab.github.io/-/",
   "feedUrl": "https://qwe72000-lab.github.io/-/feed.xml",
   "generated": "2027-01-02",
-  "count": 16,
+  "count": 17,
   "categories": [
     {
       "name": "입주·대출 준비",
@@ -20,7 +20,7 @@
     },
     {
       "name": "가전·생활템 비교",
-      "count": 9
+      "count": 10
     }
   ],
   "posts": [
@@ -390,6 +390,29 @@
       "minutes": 4,
       "published": "2027-01-01",
       "url": "https://qwe72000-lab.github.io/-/posts/airtight-container-glass-vs-pp-guide/",
+      "affiliate": false
+    },
+    {
+      "order": 17,
+      "slug": "dryer-heatpump-vs-condenser-guide",
+      "title": "의류건조기 히트펌프 vs 콘덴서 — 용량·설치·전기요금 체크리스트",
+      "description": "의류건조기를 히트펌프·콘덴서(히터)·배기식으로 나눠 차이를 정리하고, 에너지공단 효율등급에 신고된 1회 건조 소비전력량으로 전기요금을 계산했습니다. 용량 선택과 2단 직렬 설치 치수·배수·전원 조건, 필터 관리 체크리스트까지 소비자원·한국에너지공단·LG전자 설치 안내 기준으로 담았습니다.",
+      "category": "가전·생활템 비교",
+      "tags": [
+        "의류건조기",
+        "히트펌프건조기",
+        "콘덴서건조기",
+        "건조기전기요금",
+        "건조기용량",
+        "건조기설치",
+        "직렬설치",
+        "스태킹키트",
+        "건조기필터",
+        "에너지효율등급"
+      ],
+      "minutes": 6,
+      "published": "2027-01-02",
+      "url": "https://qwe72000-lab.github.io/-/posts/dryer-heatpump-vs-condenser-guide/",
       "affiliate": false
     }
   ]
