@@ -3,8 +3,8 @@
   "tagline": "신혼·입주·가전 실전 가이드",
   "baseUrl": "https://qwe72000-lab.github.io/-/",
   "feedUrl": "https://qwe72000-lab.github.io/-/feed.xml",
-  "generated": "2027-01-02",
-  "count": 17,
+  "generated": "2027-01-03",
+  "count": 18,
   "categories": [
     {
       "name": "입주·대출 준비",
@@ -20,7 +20,7 @@
     },
     {
       "name": "가전·생활템 비교",
-      "count": 10
+      "count": 11
     }
   ],
   "posts": [
@@ -413,6 +413,29 @@
       "minutes": 6,
       "published": "2027-01-02",
       "url": "https://qwe72000-lab.github.io/-/posts/dryer-heatpump-vs-condenser-guide/",
+      "affiliate": false
+    },
+    {
+      "order": 18,
+      "slug": "fan-heater-vs-carbon-vs-radiator-guide",
+      "title": "온풍기 vs 전기히터(카본·석영관) vs 라디에이터 — 전기요금·난방 범위·화재 안전 체크리스트",
+      "description": "온풍기(PTC)·전기히터(카본·석영관)·라디에이터(컨벡터)를 무엇을 데우는지로 나눠 비교하고, 한국에너지공단 신고 소비전력과 한국전력 주택용 저압 2027년 1분기 누진 요금으로 한 달 추가 요금을 계산했습니다. 화재·과열 통계에서 뽑은 가연물 거리·콘센트·KC 인증 체크리스트까지 담았습니다.",
+      "category": "가전·생활템 비교",
+      "tags": [
+        "온풍기",
+        "전기히터",
+        "라디에이터",
+        "카본히터",
+        "석영관히터",
+        "컨벡터",
+        "PTC온풍기",
+        "전기난로전기요금",
+        "난방기구안전",
+        "겨울전기요금"
+      ],
+      "minutes": 5,
+      "published": "2027-01-03",
+      "url": "https://qwe72000-lab.github.io/-/posts/fan-heater-vs-carbon-vs-radiator-guide/",
       "affiliate": false
     }
   ]

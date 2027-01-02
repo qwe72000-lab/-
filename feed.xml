@@ -6,8 +6,21 @@
     <atom:link href="https://qwe72000-lab.github.io/-/feed.xml" rel="self" type="application/rss+xml"/>
     <description>입주 일정, 대출 서류, 가구·가전 고르는 기준을 표와 체크리스트로 정리한 생활 가이드.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:09:59 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 03 Jan 2027 05:13:48 +0900</lastBuildDate>
     <generator>집노트 build_site.py</generator>
+    <item>
+      <title>온풍기 vs 전기히터(카본·석영관) vs 라디에이터 — 전기요금·난방 범위·화재 안전 체크리스트</title>
+      <link>https://qwe72000-lab.github.io/-/posts/fan-heater-vs-carbon-vs-radiator-guide/</link>
+      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/fan-heater-vs-carbon-vs-radiator-guide/</guid>
+      <pubDate>Sun, 03 Jan 2027 09:00:00 +0900</pubDate>
+      <category>가전·생활템 비교</category>
+      <category>온풍기</category>
+      <category>전기히터</category>
+      <category>라디에이터</category>
+      <category>카본히터</category>
+      <category>석영관히터</category>
+      <description>온풍기(PTC)·전기히터(카본·석영관)·라디에이터(컨벡터)를 무엇을 데우는지로 나눠 비교하고, 한국에너지공단 신고 소비전력과 한국전력 주택용 저압 2027년 1분기 누진 요금으로 한 달 추가 요금을 계산했습니다. 화재·과열 통계에서 뽑은 가연물 거리·콘센트·KC 인증 체크리스트까지 담았습니다.</description>
+    </item>
     <item>
       <title>의류건조기 히트펌프 vs 콘덴서 — 용량·설치·전기요금 체크리스트</title>
       <link>https://qwe72000-lab.github.io/-/posts/dryer-heatpump-vs-condenser-guide/</link>
@@ -124,19 +137,6 @@
       <category>제습기평수</category>
       <category>제습기제습량</category>
       <description>공기청정기와 제습기를 살 때 확인할 면적 표시, CA인증, 필터 교체 비용, 제습량, 소비전력 계산 기준을 표로 정리했습니다. 교체용 필터, 온습도계, 물통 청소용품 기준도 함께 봅니다.</description>
-    </item>
-    <item>
-      <title>로봇청소기 고르는 기준 — 물걸레·직배수 비교표</title>
-      <link>https://qwe72000-lab.github.io/-/posts/robot-vacuum-buying-guide/</link>
-      <guid isPermaLink="true">https://qwe72000-lab.github.io/-/posts/robot-vacuum-buying-guide/</guid>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-      <category>가전·생활템 비교</category>
-      <category>로봇청소기고르는법</category>
-      <category>로봇청소기비교</category>
-      <category>물걸레로봇청소기</category>
-      <category>직배수로봇청소기</category>
-      <category>로봇청소기도킹스테이션</category>
-      <description>로봇청소기를 고를 때 흡입력, 물걸레 리프팅, 자동 먼지 비움, 직배수 도킹스테이션, 소음, A/S를 비교하는 기준을 표로 정리했습니다. 설치 전 문턱·전원·배수 조건과 세정제·더스트백·경사로 기준도 함께 봅니다.</description>
     </item>
   </channel>
 </rss>
